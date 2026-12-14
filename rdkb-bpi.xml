@@ -3,7 +3,7 @@
     <remote name="cmf" fetch="https://code.rdkcentral.com/r/" review="https://code.rdkcentral.com/r/" />
     <remote name="rdkcentral" fetch="https://github.com/rdkcentral" review="https://github.com/rdkcentral" />
     <remote name="github" fetch="https://github.com" review="https://github.com" />
-    <remote name="yocto" fetch="https://git.yoctoproject.org/git"/>
+    <remote name="yocto" fetch="https://git.yoctoproject.org/git" />
     <remote name="mediatek" fetch="https://git01.mediatek.com" review="" />
     <default remote="cmf" revision="master" sync-j="2" />
 
@@ -12,7 +12,7 @@
     <project name="mediatek/meta-cmf-filogic" remote="github" path="meta-cmf-filogic" revision="211fa3d81ae19cc5c6be731d52b1aa6733336b71" />
     <project name="mediatek/meta-filogic" remote="github" path="meta-filogic" revision="c67a32a7c8876b328a8d1eeaca213e860d85b3ce" />
 
-    <project name="meta-cmf-mesh" remote="rdkcentral" path="meta-cmf-mesh" revision="develop" />
+    <project name="meta-cmf-mesh" remote="rdkcentral" path="meta-cmf-mesh" revision="2031c28abaef8b372f38899be33905cd7acc7047" />
 
     <project name="rdkcentral/meta-cmf-bananapi" remote="github" path="meta-cmf-bananapi" revision="develop" />
     <project name="rdkcentral/meta-rdk-broadband-apps" remote="github" path="meta-rdk-broadband-apps" revision="main" />
