@@ -14,7 +14,7 @@
 
     <project name="meta-cmf-bananapi" remote="rdkcentral" path="meta-cmf-bananapi" revision="046c2c285d915007d2902d41930fa8b2391ab3ec" />
     <project name="meta-cmf-mesh" remote="rdkcentral" path="meta-cmf-mesh" revision="c8561fa3f1c005648d9646efd40300894dabe31c" />
-    <project name="meta-cmf-broadband" remote="rdkcentral" path="meta-cmf-broadband" revision="bce42f2de69a7248224e999e556c05d77ac75d2f" />
+    <project name="meta-cmf-broadband" remote="rdkcentral" path="meta-cmf-broadband" revision="efb940d7acde556ef14f77451b3528e2d523f303" />
     <project name="meta-rdk-broadband" remote="rdkcentral" path="meta-rdk-broadband" revision="e231c1f4464b0768275b8f2bf0c7d212566d02ab" />
 
     <project name="rdkcentral/meta-rdk-broadband-apps" remote="github" path="meta-rdk-broadband-apps" revision="main" />
