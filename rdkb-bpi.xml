@@ -12,7 +12,7 @@
     <project name="mediatek/meta-cmf-filogic" remote="github" path="meta-cmf-filogic" revision="211fa3d81ae19cc5c6be731d52b1aa6733336b71" />
     <project name="mediatek/meta-filogic" remote="github" path="meta-filogic" revision="c67a32a7c8876b328a8d1eeaca213e860d85b3ce" />
 
-    <project name="meta-cmf-bananapi" remote="rdkcentral" path="meta-cmf-bananapi" revision="046c2c285d915007d2902d41930fa8b2391ab3ec" />
+    <project name="meta-cmf-bananapi" remote="rdkcentral" path="meta-cmf-bananapi" revision="1e2a0547c93fdadbfbea1523c567ffc450926c03" />
     <project name="meta-cmf-mesh" remote="rdkcentral" path="meta-cmf-mesh" revision="c8561fa3f1c005648d9646efd40300894dabe31c" />
     <project name="meta-cmf-broadband" remote="rdkcentral" path="meta-cmf-broadband" revision="efb940d7acde556ef14f77451b3528e2d523f303" />
     <project name="meta-rdk-broadband" remote="rdkcentral" path="meta-rdk-broadband" revision="e231c1f4464b0768275b8f2bf0c7d212566d02ab" />
